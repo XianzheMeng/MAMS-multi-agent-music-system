@@ -33,7 +33,7 @@ No musical expertise. No manual editing. Just your idea – and a complete song.
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/agentic-harmony.git
+git clone https://github.com/XianzheMeng/MAMS-multi-agent-music-system.git
 cd agentic-harmony
 pip install -r requirements.txt
 ```
@@ -46,15 +46,30 @@ pip install -r requirements.txt
 Create a `.env` file in the project root:
 
 ```env
-# Required for lyrics generation
-ZHIPUAI_API_KEY=your_zhipuai_key
-
-# At least one music generation service
-MINIMAX_API_KEY=your_minimax_key
-# or
-UDIO_API_KEY=your_udio_key
-# or
-STABILITY_API_KEY=your_stability_key
+SUNO_API_URL=
+SUNO_API_KEY=
+MUREKA_API_URL=
+MUREKA_API_KEY=
+UDIO_API_URL=
+UDIO_API_KEY=
+UDIO_AUTH_TOKEN=
+STABILITY_API_KEY=
+MUBERT_API_KEY=
+MUBERT_API_URL=
+REPLICATE_API_TOKEN=
+GOOGLE_APPLICATION_CREDENTIALS=
+VERTEX_AI_PROJECT_ID=
+VERTEX_AI_LOCATION=
+OPENAI_API_KEY=
+ALIYUN_ACCESS_KEY=
+ALIYUN_ACCESS_SECRET=
+ALIYUN_REGION=
+TENCENT_SECRET_ID=
+TENCENT_SECRET_KEY=
+TENCENT_REGION=
+TENCENT_MUSIC_API_ENDPOINT=
+MINIMAX_API_KEY=
+ZHIPUAI_API_KEY=
 ```
 
 ### 3. Run the System
