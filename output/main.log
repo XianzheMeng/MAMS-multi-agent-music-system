@@ -1,0 +1,266 @@
+2026-03-31 14:54:34,581 - Main - ERROR - Workflow failed: VERTEX_AI_PROJECT_ID missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS\main.py", line 82, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS\orchestration\supervisor.py", line 58, in __init__
+    self.creative_director = CreativeDirectorAgent()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS\agents\creative_director.py", line 23, in __init__
+    self.lyria_client = LyriaClient()
+                        ^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS\clients\lyria_client.py", line 22, in __init__
+    raise ValueError("VERTEX_AI_PROJECT_ID missing")
+ValueError: VERTEX_AI_PROJECT_ID missing
+2026-03-31 14:54:34,585 - Main - INFO - Cleaned up temp on exit
+2026-04-02 07:53:50,807 - Main - ERROR - Workflow failed: VERTEX_AI_PROJECT_ID missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 60, in __init__
+    self.creative_director = CreativeDirectorAgent()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\creative_director.py", line 23, in __init__
+    self.lyria_client = LyriaClient()
+                        ^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\lyria_client.py", line 22, in __init__
+    raise ValueError("VERTEX_AI_PROJECT_ID missing")
+ValueError: VERTEX_AI_PROJECT_ID missing
+2026-04-02 07:53:50,813 - Main - INFO - Cleaned up temp on exit
+2026-04-02 10:07:47,645 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 18, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 10:07:47,653 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:33:25,144 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:33:52,855 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 18, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 14:33:52,859 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:37:48,201 - Main - ERROR - Workflow failed: MUBERT_API_KEY not set. Please add to .env file.
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 20, in __init__
+    self.mubert_client = MubertClient()
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\mubert_client.py", line 18, in __init__
+    self._validate_config()
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\mubert_client.py", line 22, in _validate_config
+    raise ValueError("MUBERT_API_KEY not set. Please add to .env file.")
+ValueError: MUBERT_API_KEY not set. Please add to .env file.
+2026-04-02 14:37:48,205 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:39:15,225 - Main - ERROR - Workflow failed: REPLICATE_API_TOKEN missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 65, in __init__
+    self.research = ResearchAgent()
+                    ^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\research.py", line 14, in __init__
+    self.musicgen_client = MusicGenClient()
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\musicgen_client.py", line 32, in __init__
+    raise ValueError("REPLICATE_API_TOKEN missing")
+ValueError: REPLICATE_API_TOKEN missing
+2026-04-02 14:39:15,230 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:44:07,545 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 14:44:07,548 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:55:23,080 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 14:55:23,083 - Main - INFO - Cleaned up temp on exit
+2026-04-02 14:57:08,385 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 14:57:08,389 - Main - INFO - Cleaned up temp on exit
+2026-04-02 15:01:58,911 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 15:01:58,914 - Main - INFO - Cleaned up temp on exit
+2026-04-02 15:04:57,727 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 15:04:57,730 - Main - INFO - Cleaned up temp on exit
+2026-04-02 15:13:24,608 - Main - ERROR - Workflow failed: 'APIConfig' object has no attribute 'udio_api_key'
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 61, in __init__
+    self.vocal_pop = VocalPopAgent()
+                     ^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\vocal_pop.py", line 17, in __init__
+    self.udio_client = UdioClient()
+                       ^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\udio_client.py", line 13, in __init__
+    self.api_key = config.api.udio_api_key
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'APIConfig' object has no attribute 'udio_api_key'. Did you mean: 'suno_api_key'?
+2026-04-02 15:13:24,611 - Main - INFO - Cleaned up temp on exit
+2026-04-02 15:13:55,688 - Main - ERROR - Workflow failed: STABILITY_API_KEY missing
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 126, in main
+    supervisor = SupervisorAgent()
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 62, in __init__
+    self.atmosphere = AtmosphereAgent()
+                      ^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\agents\atmosphere.py", line 19, in __init__
+    self.stable_audio_client = StableAudioClient()
+                               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\clients\stable_audio_client.py", line 18, in __init__
+    raise ValueError("STABILITY_API_KEY missing")
+ValueError: STABILITY_API_KEY missing
+2026-04-02 15:13:55,691 - Main - INFO - Cleaned up temp on exit
+2026-04-02 16:36:18,673 - Main - ERROR - Workflow failed: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 127, in main
+    result = await supervisor.run(user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 480, in run
+    final_state = await self.workflow.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 3462, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2943, in astream
+    ) = self._defaults(
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2417, in _defaults
+    raise ValueError(
+ValueError: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+2026-04-02 16:36:18,679 - Main - INFO - Cleaned up temp on exit
+2026-04-02 19:07:00,087 - Main - ERROR - Workflow failed: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 127, in main
+    result = await supervisor.run(user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 480, in run
+    final_state = await self.workflow.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 3462, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2943, in astream
+    ) = self._defaults(
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2417, in _defaults
+    raise ValueError(
+ValueError: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+2026-04-02 19:07:00,092 - Main - INFO - Cleaned up temp on exit
+2026-04-02 23:25:17,536 - Main - INFO - Cleaned up temp on exit
+2026-04-02 23:37:08,884 - Main - ERROR - Workflow failed: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 127, in main
+    result = await supervisor.run(user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\Desktop\MAMS2\orchestration\supervisor.py", line 480, in run
+    final_state = await self.workflow.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 3462, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2943, in astream
+    ) = self._defaults(
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\lenovo\anaconda3\envs\PythonProject3\Lib\site-packages\langgraph\pregel\main.py", line 2417, in _defaults
+    raise ValueError(
+ValueError: Checkpointer requires one or more of the following 'configurable' keys: thread_id, checkpoint_ns, checkpoint_id
+2026-04-02 23:37:08,890 - Main - INFO - Cleaned up temp on exit
+2026-04-02 23:50:17,073 - Main - ERROR - Workflow failed: 'dict' object has no attribute 'final_audio'
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\MAMS2\main.py", line 132, in main
+    print(f"\nFinal audio saved to: {result.final_audio}")
+                                     ^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'final_audio'
+2026-04-02 23:50:17,078 - Main - INFO - Cleaned up temp on exit
+2026-04-03 09:57:06,887 - Main - INFO - Cleaned up temp on exit
+2026-04-03 10:04:12,776 - Main - INFO - Cleaned up temp on exit
+2026-04-03 12:25:56,931 - Main - INFO - Cleaned up temp on exit
+2026-04-03 12:38:50,114 - Main - INFO - Cleaned up temp on exit
+2026-04-03 12:56:57,939 - Main - INFO - Cleaned up temp on exit
+2026-04-03 13:03:35,921 - Main - INFO - Cleaned up temp on exit
+2026-04-03 13:34:46,089 - Main - INFO - Cleaned up temp on exit
+2026-04-03 15:32:45,552 - Main - INFO - Cleaned up temp on exit
